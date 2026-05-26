@@ -567,7 +567,7 @@ jobs:
       - name: Add OpenClash default config to uci-defaults
         run: |
           cat >> ${{ github.workspace }}/glinet/99-custom.sh << 'EOF'
-          # ========== OpenClash 预配置（避免启动崩溃） ==========
+          #========== OpenClash 预配置（避免启动崩溃） ==========
           # 1. 禁用所有自动更新，防止联网下载地理库导致崩溃
           uci set openclash.config.auto_update_subscribe='0'
           uci set openclash.config.auto_download_geo='0'
